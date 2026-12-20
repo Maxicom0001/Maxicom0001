@@ -63,4 +63,4 @@ I’m open to working on unique, challenging projects.
 ## Ethos
 
 
-![Kitty kitten](<img width="1008" height="1008" alt="kittykitten" src="https://github.com/user-attachments/assets/8cffc028-fae6-48b6-94de-2a3fa6c891b7" />)
+![Kitty kitten](kittykitten.png)
