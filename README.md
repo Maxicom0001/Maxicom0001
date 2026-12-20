@@ -54,13 +54,13 @@ Currently deepening my knowledge in:
 - Drawing, painting, and 3D modeling  
 - Simulating physics and genetic algorithms
 
-## 🤝 Let's Collaborate
+## Let's Collaborate
 
 I’m open to working on unique, challenging projects.
 
 **Discord**: `maxicom`
 
-## 🧠 Ethos
+## Ethos
 
 
-![kitty kitten]([https://cdn.discordapp.com/attachments/795084091187396609/1383936380396109836/Screenshot_20250616_002851_Instagram.jpg?ex=68509ab1&is=684f4931&hm=b6f6b179b6cd9bebd6517f59f3d58e80fe12e322365ff3fed6f8ab3dc2f395b3&](https://media.discordapp.net/attachments/795084091187396609/1383936380396109836/Screenshot_20250616_002851_Instagram.jpg?ex=6b2856b1&is=6b270531&hm=e7356dbe7cf3f65087c624521ff807c57c910e1c44739d98a4d57b5f431401de&format=webp))
+![Kitty kitten](https://cdn.discordapp.com/attachments/795084091187396609/1383936380396109836/Screenshot_20250616_002851_Instagram.jpg?ex=68509ab1&is=684f4931&hm=b6f6b179b6cd9bebd6517f59f3d58e80fe12e322365ff3fed6f8ab3dc2f395b3&)
