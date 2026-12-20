@@ -1,14 +1,7 @@
 
 # Maxicom
 
-Martial arts instructor by day, code craftsman by night.
-
-I’m driven by the pursuit of perfection—whether it’s in technique, design, or low-level systems. My journey into programming started with one goal: to **create**. Especially games. I build things from the ground up because understanding the foundations matters.
-
-„An idiot admires complexity,
-a genius admires simplicity”
-
-## 🛠 Tech Stack
+## Tech Stack
 
 **Languages & Tools I use or explore:**
 
@@ -16,7 +9,7 @@ a genius admires simplicity”
 - **Low-level**:  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="20"/> C++  
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/X86_Assembly_Logo.svg" width="20"/> Assembly x64  
- Rust
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-plain.svg" width="20"/> Rust  
 
 - **High-level**:  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="20"/> C#  
@@ -46,12 +39,12 @@ Currently deepening my knowledge in:
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-plain.svg" width="20"/> **Rust**  
 - <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/X86_Assembly_Logo.svg" width="20"/> **Assembly x64**  
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="20"/> **C++**
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="20"/> **R**
 
 
 
 
-
-## 🎯 Interests
+## Interests
 
 - Low-level systems  
 - Game development  
@@ -63,11 +56,11 @@ Currently deepening my knowledge in:
 
 ## 🤝 Let's Collaborate
 
-I’m open to working on serious, challenging, well-designed projects—especially those that require depth and attention to detail.
+I’m open to working on unique, challenging projects.
 
 **Discord**: `maxicom`
 
 ## 🧠 Ethos
 
 
-![kitty kitten](https://cdn.discordapp.com/attachments/795084091187396609/1383936380396109836/Screenshot_20250616_002851_Instagram.jpg?ex=68509ab1&is=684f4931&hm=b6f6b179b6cd9bebd6517f59f3d58e80fe12e322365ff3fed6f8ab3dc2f395b3&)
+![kitty kitten]([https://cdn.discordapp.com/attachments/795084091187396609/1383936380396109836/Screenshot_20250616_002851_Instagram.jpg?ex=68509ab1&is=684f4931&hm=b6f6b179b6cd9bebd6517f59f3d58e80fe12e322365ff3fed6f8ab3dc2f395b3&](https://media.discordapp.net/attachments/795084091187396609/1383936380396109836/Screenshot_20250616_002851_Instagram.jpg?ex=6b2856b1&is=6b270531&hm=e7356dbe7cf3f65087c624521ff807c57c910e1c44739d98a4d57b5f431401de&format=webp))
