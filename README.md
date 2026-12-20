@@ -63,4 +63,4 @@ I’m open to working on unique, challenging projects.
 ## Ethos
 
 
-![Kitty kitten](https://cdn.discordapp.com/attachments/795084091187396609/1383936380396109836/Screenshot_20250616_002851_Instagram.jpg?ex=68509ab1&is=684f4931&hm=b6f6b179b6cd9bebd6517f59f3d58e80fe12e322365ff3fed6f8ab3dc2f395b3&)
+![Kitty kitten](<img width="1008" height="1008" alt="kittykitten" src="https://github.com/user-attachments/assets/8cffc028-fae6-48b6-94de-2a3fa6c891b7" />)
